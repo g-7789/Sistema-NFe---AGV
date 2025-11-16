@@ -1,0 +1,189 @@
+.retangulo-cima{
+  background: rgba(3, 19, 109, 0.815); 
+  padding: 20px 20px;
+  border-radius: 1px;
+  width: 100%;           /* ocupa toda a largura */
+  position: fixed;       /* fixa no topo da tela */
+  top: 0;                /* topo da tela */
+  left: 0;               /* alinhado à esquerda */
+  z-index: 1000;          /* fica na frente de tudo */
+}
+
+.retangulo-baixo{
+  background: rgba(3, 19, 109, 0.815);
+  padding: 20px 20px;
+  border-radius: 1px;
+  width: 100%;
+  position: fixed;  /* fixa na tela */
+  bottom: 0;        /* cola no rodapé da tela */
+  left: 0;
+  z-index: 1000;
+}
+
+.top-bar {
+    width: 100%;
+    height: 100px;               /* aumenta a altura da barra */
+    background-color: #002147;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 24px;             /* aumenta o tamanho do texto se quiser */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* Estilo geral */
+body {
+    padding-top: 10px;
+    margin: 10px;
+    margin-top: 5px;
+    padding: 0;
+    height: 100vh;
+    display: flex; /* Centraliza tudo */
+    justify-content: center;
+    align-items: center;
+    background-color:#cbd2e5
+}
+
+/* Caixa principal minimalista estilo Totvs */
+.mainContent {
+    background: rgb(255, 255, 255);  /* fundo semi-transparente */
+    padding: 10px 20px;             /* menos espaçamento interno */
+    border-radius: 8px;             /* cantos arredondados suaves */
+    box-shadow: 0 4px 15px rgba(26, 25, 25, 0.308); /* sombra leve */
+    text-align: center;
+    color: #030303bd;
+    max-width: 400px;               /* largura máxima menor */
+    width: 90%;                      /* ocupa até 90% da tela se for menor que 400px */
+    margin: 0 auto;                 /* centraliza horizontalmente */
+}
+
+/* Título */
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.linha-azul {
+    width: 60%;
+    height: 2px;
+    background-color: #5dade2;
+    margin: 15px auto;
+    border-radius: 1px;
+    position: relative;   /* ou absolute se quiser flutuar sobre tudo */
+    z-index: 10;          /* maior que a cor de fundo da caixa */
+}  
+
+/* Texto */
+p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color:#000000
+}
+
+.Caixas input {
+    width: 100%;
+    padding: 12px 0px 12px 12px; /* espaço pra ícone depois */
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 0px;           /* cantos suaves */
+    font-size: 16px;
+    text-align: left;              /* texto começa à esquerda */
+    background-color: rgb(255, 255, 255);
+    color: #000000;
+    position: center;
+}
+
+
+/* Botão */
+button {
+    background-color: #144e4e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #01acacf1;
+}
+
+/* Mensagem */
+#mensagem {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.linkContaExistente {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: #d3e2e6;
+    transition: background 0.3s;
+}
+
+.linkContaExistente:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.linkcadastro_user {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: #d3e2e6;
+    transition: background 0.3s;
+}
+
+.linkcadastro_user:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.import_notas {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: #d3e2e6;
+    transition: background 0.3s;
+}
+
+.relatorios {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: #d3e2e6;
+    transition: background 0.3s;
+}
+
+.sair_homepage {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: #d3e2e6;
+    transition: background 0.3s;
+}

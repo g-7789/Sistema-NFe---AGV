@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+<body>
+    <div class="retangulo-cima">      <!--Obrigatorio ter esse inicio-->  
+        <div class="top-bar">
+            <div class="logo"></div>
+            Sistema NFE
+        </div>                          <!--Obrigatorio ter esse inicio--> 
+        
+    <div class="mainContent">
+        <h1>Login</h1>
+        <p>Entre com seus dados:</p>
+
+        <div class="Caixas">
+            <form method="POST">
+                <input type="text" name="Username" placeholder="Usuário" required>
+                <input type="password" name="Password" placeholder="Senha" required>
+                <button type="submit">Entrar</button>
+               
+            </form>
+        </div>
+        <a class = "linkcadastro_user" href="{{ url_for('cadastro_user') }}">Não tem uma conta? Faça seu cadastro</a>
+        <p id="mensagem">{{ mensagem }}</p>
+        <div class="retangulo-baixo">      <!--Obrigatorio ter esse inicio-->  
+    </div>
+</body>
+</html>

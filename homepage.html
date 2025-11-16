@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+<body>
+    <div class="mainContent">
+        <h1>Bem-vindo, {{mensagem}}!</h1>
+        <p>Escolha o que deseja fazer:</p>
+        <form method = "POST">
+            <a class = "import_notas" href="importarNotas">Importar Notas</a><br><br>
+            <a class = "relatorios" href="relatorios">Ver Relatórios</a><br><br>
+            <a class = "sair_homepage" href="{{ url_for('cadastro_user') }}"> Sair</a>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGV</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+
+</html>
+
+
+
+<body>
+    <div class="retangulo-cima">      <!--Obrigatorio ter esse inicio-->  
+        <div class="top-bar">
+            <div class="logo"></div>
+            Sistema NFe - AGV
+        </div>                          <!--Obrigatorio ter esse inicio--> 
+
+        <h class="logo">Sistema NFE - AGV</h>
+    </div> <!--Aqui é colocado o retangulo emcima-->
+
+    <div class="mainContent"> <!--Aqui é colocado o Quadrado central-->
+        <h1 id="saudacao">Bem-vindo!</h1> <!--Aqui é a Saudação a cada tempo-->
+
+        <div class="linha-azul"></div> <!-- linha fina azul -->
+
+        <script>
+            const saudacao = document.getElementById('saudacao');
+            const hora = new Date().getHours();
+
+            if (hora >= 6 && hora < 12) {
+                saudacao.textContent = 'Bom dia, seja bem-vindo';
+            } else if (hora >= 12 && hora < 18) {
+                saudacao.textContent = 'Boa tarde, seja bem-vindo ';
+            } else {
+                saudacao.textContent = 'Boa noite, seja bem-vindo';
+            }
+        </script>
+
+        <div class="Caixas">
+            <form method="POST">
+                <input type="text" name="Username" placeholder="Usuario" required>
+                <input type="password" name="Password" placeholder="Senha" required>
+                <button type="submit">Cadastrar</button>
+            </form>
+        </div>
+        <!--link para logar em uma conta existente 😎💅-->
+        <a class="linkContaExistente" href="{{ url_for('login_conta_existente') }}">Já tem uma conta? Faça login</a>
+
+        <p id="mensagem">{{ mensagem }}</p>
+    </div>
+    <div class="retangulo-baixo"></div>
+
+</body>
+
+</html>
